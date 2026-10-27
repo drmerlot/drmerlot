@@ -7,8 +7,12 @@ seven years building production ML and data systems. Moving to West Michigan.
 **Current work**
 
 - [**dc-cooling-water**](https://github.com/drmerlot/dc-cooling-water): weather-driven data center cooling water
-  model; vectorized Monte Carlo ensembles, xarray output, dask, and a CSDMS Basic Model Interface. The model behind
+  models (cooling towers, closed loop, lake-source) with vectorized Monte Carlo ensembles, xarray and dask, CSDMS
+  Basic Model Interfaces, and results published as zarr in a STAC catalog. The model behind
   [Water Ledger](https://waterledger.org/mi/), a public tool for every Michigan city and township.
+- [**attains-trace**](https://github.com/drmerlot/attains-trace): trace any US watershed downstream or upstream and
+  list the impaired waters, causes and TMDLs along the way (EPA ATTAINS, USGS WBD); geopandas, and a PostGIS mirror
+  that runs the traces as recursive SQL.
 - [**rivershapeml-more-data**](https://github.com/drmerlot/rivershapeml-more-data): rebuilds a national
   channel-geometry model's training data from the USGS Water Data OGC API and re-predicts it for NHDPlus reaches.
 - [**gradeline**](https://github.com/drmerlot/gradeline): building-level water-risk features from lidar terrain,
@@ -22,4 +26,4 @@ seven years building production ML and data systems. Moving to West Michigan.
 [vsa-gfs-forecast](https://github.com/drmerlot/vsa-gfs-forecast), the SWAT-VSA and NOAA GFS coupling (Environmental
 Modelling & Software, 2016).
 
-Python · xarray · geopandas · rasterio · dask · numpy · PyTorch · R · SQL
+Python · xarray · geopandas · rasterio · dask · zarr · STAC · PostGIS · numpy · PyTorch · R · SQL
