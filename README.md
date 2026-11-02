@@ -13,7 +13,7 @@ seven years building production ML and data systems. Moving to West Michigan.
 - [**attains-trace**](https://github.com/drmerlot/attains-trace): trace any US watershed downstream or upstream and
   list the impaired waters, causes and TMDLs along the way (EPA ATTAINS, USGS WBD); geopandas, and a PostGIS mirror
   that runs the traces as recursive SQL.
-- [**rivershapeml-more-data**](https://github.com/drmerlot/rivershapeml-more-data): rebuilds a national
+- [**rivershapeml-more-data**](https://github.com/northlinehydrology/rivershapeml-more-data): rebuilds a national
   channel-geometry model's training data from the USGS Water Data OGC API and re-predicts it for NHDPlus reaches.
 - [**gradeline**](https://github.com/drmerlot/gradeline): building-level water-risk features from lidar terrain,
   soils and land cover (rasterio, geopandas, numba priority-flood, HAND).
