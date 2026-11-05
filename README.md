@@ -1,29 +1,24 @@
 ### Andrew Sommerlot
 
-Hydrologist and scientific software developer. PhD in biological systems engineering (watershed hydrology and
-water-quality modeling with SWAT), modeling team on the EPA Chesapeake Bay Program's Phase 6 watershed model, then
-seven years building production ML and data systems. Moving to West Michigan.
+Hydrologist and scientific software developer. PhD in biological systems engineering (watershed and water-quality
+modeling with SWAT), modeling team on the EPA Chesapeake Bay Program's Phase 6 watershed model, then seven years
+building production ML and data systems. Moving to West Michigan.
 
-**Current work**
+**Current work** (open source under [Northline Hydrology](https://github.com/northlinehydrology))
 
-- [**dc-cooling-water**](https://github.com/drmerlot/dc-cooling-water): weather-driven data center cooling water
-  models (cooling towers, closed loop, lake-source) with vectorized Monte Carlo ensembles, xarray and dask, CSDMS
-  Basic Model Interfaces, and results published as zarr in a STAC catalog. The model behind
-  [Water Ledger](https://waterledger.org/mi/), a public tool for every Michigan city and township.
-- [**attains-trace**](https://github.com/drmerlot/attains-trace): trace any US watershed downstream or upstream and
-  list the impaired waters, causes and TMDLs along the way (EPA ATTAINS, USGS WBD); geopandas, and a PostGIS mirror
-  that runs the traces as recursive SQL.
-- [**rivershapeml-more-data**](https://github.com/northlinehydrology/rivershapeml-more-data): rebuilds a national
-  channel-geometry model's training data from the USGS Water Data OGC API and re-predicts it for NHDPlus reaches.
-- [**gradeline**](https://github.com/drmerlot/gradeline): building-level water-risk features from lidar terrain,
-  soils and land cover (rasterio, geopandas, numba priority-flood, HAND).
-- [**shoal-twin**](https://github.com/drmerlot/shoal-twin): EPA SWMM calibrated to a USGS gauge through pyswmm,
-  with machine-learning surrogates.
-- [**custom-pytorch-metal-ops-demo**](https://github.com/drmerlot/custom-pytorch-metal-ops-demo): PyTorch operators
-  written as Metal GPU kernels behind a C++ extension.
+- [**waterledger**](https://github.com/northlinehydrology/waterledger): open models and public data for the water use
+  of data centers and other large water users, by state. Powers [Water Ledger](https://waterledger.org/).
+- [**basin-ledger**](https://github.com/northlinehydrology/basin-ledger): couples SWAT+, NextGen, MODFLOW 6 and
+  water-user models through BMI, to balance a basin's water day by day.
+- [**swatplus-bmi**](https://github.com/northlinehydrology/swatplus-bmi): SWAT+ stepped one day at a time through BMI,
+  with saved state and branching.
+- [**rivershapeml-more-data**](https://github.com/northlinehydrology/rivershapeml-more-data): more USGS channel
+  measurements for a national channel-geometry model.
 
-**Earlier:** [getMet](https://github.com/drmerlot/getMet) (R, on CRAN), meteorological data for hydrologic models;
-[vsa-gfs-forecast](https://github.com/drmerlot/vsa-gfs-forecast), the SWAT-VSA and NOAA GFS coupling (Environmental
+**Also:** [gradeline](https://github.com/drmerlot/gradeline) (building-level water risk from terrain),
+[custom-pytorch-metal-ops-demo](https://github.com/drmerlot/custom-pytorch-metal-ops-demo) (PyTorch operators as Metal
+GPU kernels), [getMet](https://github.com/drmerlot/getMet) (R, on CRAN),
+[vsa-gfs-forecast](https://github.com/drmerlot/vsa-gfs-forecast) (SWAT-VSA with NOAA GFS forecasts, Environmental
 Modelling & Software, 2016).
 
-Python · xarray · geopandas · rasterio · dask · zarr · STAC · PostGIS · numpy · PyTorch · R · SQL
+Python · xarray · dask · geopandas · rasterio · PostGIS · PyTorch · R · SQL
