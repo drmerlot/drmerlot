@@ -8,7 +8,7 @@ building production ML and data systems. Moving to West Michigan.
 
 - [**waterledger**](https://github.com/northlinehydrology/waterledger): open models and public data for the water use
   of data centers and other large water users, by state. Powers [Water Ledger](https://waterledger.org/).
-- [**basin-ledger**](https://github.com/northlinehydrology/basin-ledger): couples SWAT+, NextGen, MODFLOW 6 and
+- [**basinledger**](https://github.com/northlinehydrology/basinledger): couples SWAT+, NextGen, MODFLOW 6 and
   water-user models through BMI, to balance a basin's water day by day.
 - [**swatplus-bmi**](https://github.com/northlinehydrology/swatplus-bmi): SWAT+ stepped one day at a time through BMI,
   with saved state and branching.
