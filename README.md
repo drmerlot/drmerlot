@@ -44,14 +44,15 @@ None of these is affiliated with the agencies or projects that make the models.
 **Water use**
 
 - [**waterledger**](https://github.com/northlinehydrology/waterledger): open models and public U.S. data for
-  estimating the water use of data centers and other large new water users, in any state. Three packages on PyPI;
-  powers [waterledger.org](https://waterledger.org/).
-- [dc-cooling-water](https://github.com/drmerlot/dc-cooling-water): weather-driven data center cooling water, as
-  Monte Carlo ensembles with a BMI.
-- [attains-trace](https://github.com/drmerlot/attains-trace): trace any HUC12 watershed up or downstream and list
-  the impaired waters, causes and TMDLs on the way (EPA ATTAINS, USGS WBD).
-- [rivershapeml-more-data](https://github.com/northlinehydrology/rivershapeml-more-data): more USGS channel
-  measurements for a national channel-geometry model.
+  estimating the water use of data centers and other large new water users, in any state. Includes
+  weather-driven cooling and battery plant models with BMIs and a watershed tracer for impaired waters and TMDLs.
+  Three packages on PyPI; powers [waterledger.org](https://waterledger.org/).
+
+**Basin studies:** coupled surface water and groundwater models of basins where data centers are being built, with
+every existing water user in the basin modeled.
+
+**Upstream:** a reservoir weir fix to [SWAT+](https://github.com/swat-model/swatplus/pull/413) and more training
+data for [RiverShapeML](https://github.com/northlinehydrology/rivershapeml-more-data).
 
 **Earlier:** [getMet](https://github.com/drmerlot/getMet) (R, on CRAN),
 [vsa-gfs-forecast](https://github.com/drmerlot/vsa-gfs-forecast) (SWAT-VSA with NOAA GFS forecasts, *Environmental
