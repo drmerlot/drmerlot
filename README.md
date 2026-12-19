@@ -1,14 +1,25 @@
 ### Andrew Sommerlot
 
-Hydrologist. I build and couple watershed, groundwater and stormwater models, mostly to answer one question: what
-does a large new water user (a data center, a battery plant, a big irrigation well field) do to a basin's water over
-time?
+[![Northline Hydrology](https://img.shields.io/badge/northlinehydrology-organization-3572a5?logo=github)](https://github.com/northlinehydrology)
+[![northlinehydrology.com](https://img.shields.io/badge/northlinehydrology.com-website-3572a5)](https://northlinehydrology.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2)](https://www.linkedin.com/in/andrewsommerlot)
+<br>
+[![basinledger](https://img.shields.io/pypi/v/basinledger?label=basinledger&color=3572a5)](https://github.com/northlinehydrology/basinledger)
+[![swatplus-bmi](https://img.shields.io/pypi/v/swatplus-bmi?label=swatplus-bmi&color=3572a5)](https://github.com/northlinehydrology/swatplus-bmi)
+[![hecras-bmi](https://img.shields.io/pypi/v/hecras-bmi?label=hecras-bmi&color=3572a5)](https://github.com/northlinehydrology/hecras-bmi)
+[![hechms-bmi](https://img.shields.io/pypi/v/hechms-bmi?label=hechms-bmi&color=3572a5)](https://github.com/northlinehydrology/hechms-bmi)
+[![epaswmm-bmi](https://img.shields.io/pypi/v/epaswmm-bmi?label=epaswmm-bmi&color=3572a5)](https://github.com/northlinehydrology/epaswmm-bmi)
+[![aermod-bmi](https://img.shields.io/pypi/v/aermod-bmi?label=aermod-bmi&color=3572a5)](https://github.com/northlinehydrology/aermod-bmi)
+[![pypsa-bmi](https://img.shields.io/pypi/v/pypsa-bmi?label=pypsa-bmi&color=3572a5)](https://github.com/northlinehydrology/pypsa-bmi)
+[![waterledger](https://img.shields.io/pypi/v/waterledger?label=waterledger&color=3572a5)](https://github.com/northlinehydrology/waterledger)
 
-PhD in biological systems engineering at Virginia Tech (watershed and water quality modeling with SWAT), two years on
-the modeling team for the Chesapeake Bay Program's Phase 6 watershed model, then seven years building and running
-production ML and data systems at startups. Since 2026 I've been back in water full time through
-[Northline Hydrology](https://northlinehydrology.com), with basin studies under way in Virginia, Michigan and Texas.
-Austin, moving to West Michigan.
+Hydrologist with eight years building data and ML systems in venture-backed tech. I build and couple watershed,
+groundwater and stormwater models, mostly to answer one question: what does a large new water user (a data center, a
+battery plant, a big irrigation well field) do to a basin's water over time?
+
+PhD in biological systems engineering at Virginia Tech (watershed and water quality modeling with SWAT) and two years
+on the modeling team for the Chesapeake Bay Program's Phase 6 watershed model. Basin studies under way through
+[Northline Hydrology](https://northlinehydrology.com) in Virginia, Michigan and Texas.
 
 **Coupling models** (open source under [northlinehydrology](https://github.com/northlinehydrology))
 
