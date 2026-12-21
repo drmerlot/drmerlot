@@ -14,8 +14,8 @@
 [![waterledger](https://img.shields.io/pypi/v/waterledger?label=waterledger&color=3572a5)](https://github.com/northlinehydrology/waterledger)
 
 Hydrologist with eight years building data and ML systems in venture-backed tech. I build and couple watershed,
-groundwater and stormwater models, mostly to answer one question: what does a large new water user (a data center, a
-battery plant, a big irrigation well field) do to a basin's water over time?
+groundwater and stormwater models, currently working on quantiying large new water users (a data center, a
+battery plant, a big irrigation well field) effects at basin scale. 
 
 PhD in biological systems engineering at Virginia Tech (watershed and water quality modeling with SWAT) and two years
 on the modeling team for the Chesapeake Bay Program's Phase 6 watershed model. Basin studies under way through
